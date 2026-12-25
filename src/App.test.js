@@ -1,5 +1,6 @@
 import { render, screen } from '@testing-library/react';
 import App from './App';
+import { findGraphUrl } from './components/Footer';
 import { LanguageProvider } from './i18n/LanguageContext';
 
 const renderApp = () =>
@@ -24,4 +25,10 @@ test('muestra la navegación principal', () => {
 test('incluye el botón de configuración (idioma y tema)', () => {
   renderApp();
   expect(screen.getByRole('button', { name: /settings|ajustes/i })).toBeInTheDocument();
+});
+
+test('toma del README del perfil el gráfico de contribuciones que esté puesto', () => {
+  const url = 'https://raw.githubusercontent.com/poncho-ajmv/poncho-ajmv/output/galaga-contribution-graph-dark.svg';
+  expect(findGraphUrl(`![Rex](assets/rex.svg)\n![Galaga](${url})`)).toBe(url);
+  expect(findGraphUrl('![Rex](assets/rex.svg)')).toBeUndefined();
 });

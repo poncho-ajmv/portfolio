@@ -19,6 +19,17 @@
 /* El tema claro le pone glow a .terminal-box; la ventana cerrada no lo lleva. */
 [data-theme="light"] .footer.terminal-box { box-shadow: none }
 
-/* Contribuciones de GitHub. Si el SVG no carga, no se renderiza nada. */
-.github-snake { margin: 0 auto 2rem; max-width: 100% }
-.github-snake img { max-width: 100%; height: auto; display: block; margin: 0 auto; opacity: .85 }
+/* Contribuciones de GitHub. Si el SVG no carga, no se renderiza nada.
+   Misma forma y separacion que las cajas de arriba y abajo. */
+.github-graph {
+  margin: 3rem 0 0;
+  padding: 1rem;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+}
+/* El SVG trae fondo negro: screen lo funde con el de la caja. */
+.github-graph img { width: 100%; height: auto; display: block; mix-blend-mode: screen }
+
+/* Sobre claro screen borraria el dibujo, asi que la caja va negra. */
+[data-theme="light"] .github-graph { background: #000 }

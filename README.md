@@ -72,7 +72,7 @@ C4Context
 
   Rel(visitor, portfolio, "Reads and downloads the CV", "HTTPS")
   Rel(portfolio, fonts, "Loads two typefaces", "HTTPS")
-  Rel(portfolio, gh, "Fetches the snake SVG", "HTTPS")
+  Rel(portfolio, gh, "Fetches the contribution SVG", "HTTPS")
   Rel(portfolio, imgcdn, "Loads avatar and banner", "HTTPS")
   Rel(portfolio, music, "Loads album art", "HTTPS")
 ```
@@ -99,7 +99,7 @@ C4Container
   Rel(visitor, spa, "Opens", "HTTPS")
   Rel(spa, assets, "Requests by path", "HTTPS")
   Rel(spa, fonts, "Loads", "HTTPS")
-  Rel(spa, runtime, "Fetches images and the snake", "HTTPS")
+  Rel(spa, runtime, "Fetches images and the contribution SVG", "HTTPS")
 ```
 
 ### Level 3 — Components inside the SPA
