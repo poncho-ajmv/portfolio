@@ -25,9 +25,8 @@ const skillsData = {
     ['Rust', 'rust'],
     ['JavaScript', 'javascript'],
     ['Java', 'java'],
-    ['C#', 'csharp'],
     ['C', 'c'],
-    ['Shell', 'bash'],
+    ['Bash', 'bash'],
     ['Markdown', 'markdown'],
   ],
   web: [
@@ -58,7 +57,7 @@ const skillsData = {
 };
 
 // Iconos monocromos: se invierten en modo oscuro para no quedar negro sobre negro.
-const MONO = ['github', 'vercel', 'render', 'bash', 'markdown', 'macos', 'unity'];
+const MONO = ['rust', 'sql', 'github', 'vercel', 'render', 'bash', 'markdown', 'macos', 'unity'];
 
 function Skills() {
   const { t } = useLang();
