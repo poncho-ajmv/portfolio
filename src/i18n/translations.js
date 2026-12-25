@@ -144,7 +144,7 @@ export const translations = {
         {
           title: 'Lienzo',
           description:
-            'Desktop image editor in Rust, in the spirit of Paint. Installable and portable for Windows, macOS and Linux, with ten themes and two languages.',
+            'Desktop image editor in Rust, in the spirit of Paint. Installable and portable for Windows, macOS and Linux, with 20 themes and ten languages.',
           tags: ['Rust', 'egui', 'Desktop', 'MIT'],
         },
         {
@@ -166,10 +166,10 @@ export const translations = {
           tags: ['Python', 'GPL-2.0', 'Cross-platform'],
         },
         {
-          title: 'Interactive Terminal',
+          title: 'Voyager Control',
           description:
-            'Emulates a Linux session in the browser: in-memory filesystem, custom aliases, and commands like cd, ls, tree and rm.',
-          tags: ['React', 'Parsing', 'MIT'],
+            'iCUE alternative for the Corsair Voyager a1600: thermal modes, RGB keyboard, S keys and the central LCD, without installing iCUE.',
+          tags: ['Rust', 'Windows', 'Hardware'],
         },
       ],
     },
@@ -336,7 +336,7 @@ export const translations = {
         {
           title: 'Lienzo',
           description:
-            'Editor de imágenes de escritorio en Rust, al estilo de Paint. Instalable y portable para Windows, macOS y Linux, con diez temas y en dos idiomas.',
+            'Editor de imágenes de escritorio en Rust, al estilo de Paint. Instalable y portable para Windows, macOS y Linux, con 20 temas y en diez idiomas.',
           tags: ['Rust', 'egui', 'Escritorio', 'MIT'],
         },
         {
@@ -358,10 +358,10 @@ export const translations = {
           tags: ['Python', 'GPL-2.0', 'Multiplataforma'],
         },
         {
-          title: 'Terminal Interactiva',
+          title: 'Voyager Control',
           description:
-            'Emula una sesión de Linux en el navegador: sistema de archivos en memoria, alias propios y comandos como cd, ls, tree y rm.',
-          tags: ['React', 'Parsing', 'MIT'],
+            'Alternativa a iCUE para la Corsair Voyager a1600: modos térmicos, teclado RGB, teclas S y la pantalla LCD central, sin instalar iCUE.',
+          tags: ['Rust', 'Windows', 'Hardware'],
         },
       ],
     },

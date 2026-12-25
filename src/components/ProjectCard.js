@@ -32,9 +32,9 @@ const projectsMeta = [
     codeLink: 'https://github.com/poncho-ajmv/respaldo-automatico-usb',
   },
   {
-    image: '/terminal.jpg',
-    liveLink: 'https://terminal-interactiva.vercel.app/',
-    codeLink: 'https://github.com/poncho-ajmv/terminal-interactiva',
+    image: '/voyager.jpg',
+    liveLink: null,
+    codeLink: 'https://github.com/poncho-ajmv/voyager-control',
   },
 ];
 
