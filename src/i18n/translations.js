@@ -81,11 +81,23 @@ export const translations = {
       ],
       education: [
         {
+          degree: "Master's Degree in Software: Artificial Intelligence and Software Development",
+          school: 'Universidad Galileo',
+          schoolUrl: 'https://www.galileo.edu/',
+          location: 'Guatemala',
+          period: '2027 – 2028',
+        },
+        {
           degree: 'Systems Engineering and Computer Science',
           school: 'Universidad Galileo',
           schoolUrl: 'https://www.galileo.edu/fisicc/',
           location: 'Guatemala',
           period: '2021 – 2026',
+        },
+        {
+          degree: 'GCI World 2026 — Data Science & AI',
+          school: 'Matsuo-Iwasawa Lab, The University of Tokyo',
+          period: '2026',
         },
       ],
     },
@@ -262,11 +274,23 @@ export const translations = {
       ],
       education: [
         {
+          degree: 'Maestría en Software: Inteligencia Artificial y Desarrollo de Software',
+          school: 'Universidad Galileo',
+          schoolUrl: 'https://www.galileo.edu/',
+          location: 'Guatemala',
+          period: '2027 – 2028',
+        },
+        {
           degree: 'Ingeniería en Sistemas y Ciencias de la Computación',
           school: 'Universidad Galileo',
           schoolUrl: 'https://www.galileo.edu/fisicc/',
           location: 'Guatemala',
           period: '2021 – 2026',
+        },
+        {
+          degree: 'GCI World 2026 — Data Science e Inteligencia Artificial',
+          school: 'Matsuo-Iwasawa Lab, The University of Tokyo',
+          period: '2026',
         },
       ],
     },
